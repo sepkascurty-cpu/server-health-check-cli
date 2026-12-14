@@ -1,5 +1,9 @@
 # Server Health Check CLI
 
+> Just a casual side project I made during a quiet moment at work, purely
+> for learning. Not production software — just me practicing Python by
+> building something small and fun.
+
 A small Python command-line program that simulates checking the health of a
 few servers. Built as a coding assignment to practice core Python patterns:
 dictionaries, `random`, `while True` menus, case-insensitive input,
